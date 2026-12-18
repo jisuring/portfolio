@@ -24,7 +24,7 @@ Jiseon의 포트폴리오 사이트입니다. Next.js로 만들었고, 정적 �
    - Project URL (예: `https://abcd1234.supabase.co`)
    - publishable 키 (또는 anon 키). **secret / service_role 키는 쓰면 안 됩니다.**
 4. 두 값을 사이트에 넣습니다.
-   - 또는 `content/site.ts`의 `guestbook` 부분에 직접 붙여 넣기 (지금은 이 방법으로 연결되어 있습니다)
+   `content/site.ts`의 `guestbook` 부분에 붙여 넣으면 됩니다. (이미 연결되어 있습니다)
 
 ### 올라온 글 공개하기
 
