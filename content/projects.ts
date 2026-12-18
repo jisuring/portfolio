@@ -17,7 +17,7 @@ export type Project = {
 export const projects: Project[] = [
   {
     slug: "project-one",
-    title: "예시 프로젝트 하나",
+    title: "예시 프로젝트 하나1",
     year: "2026",
     client: "회사 이름",
     role: "UX 설계, UI 디자인",
@@ -42,7 +42,7 @@ export const projects: Project[] = [
   },
   {
     slug: "project-two",
-    title: "예시 프로젝트 둘",
+    title: "예시 프로젝트 둘2",
     year: "2025",
     client: "회사 이름",
     role: "웹 퍼블리싱, 인터랙션",
