@@ -25,7 +25,7 @@ Jiseon의 포트폴리오 사이트입니다. Next.js로 만들었고, 정적 �
    - publishable 키 (또는 anon 키). **secret / service_role 키는 쓰면 안 됩니다.**
 4. 두 값을 넣는 방법은 둘 중 하나를 고르세요.
    - Vercel을 쓴다면: Vercel 프로젝트 > Settings > Environment Variables 에 `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_KEY` 로 추가하고 다시 배포
-   - 또는 `content/site.ts`의 `guestbook` 부분에서 `""` 따옴표 안에 직접 붙여 넣기
+   - 또는 `content/site.ts`의 `guestbook` 부분에 직접 붙여 넣기 (지금은 이 방법으로 연결되어 있습니다)
 
 ### 올라온 글 공개하기
 

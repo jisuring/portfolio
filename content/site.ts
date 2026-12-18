@@ -12,11 +12,11 @@ export const site = {
   ],
   skills: ["Figma", "HTML, CSS", "JavaScript", "React, Next.js", "디자인 시스템"],
   email: "hello@example.com",
-  // 방명록 연결 정보. Supabase 대시보드 > Project Settings > API Keys 에서 복사해 넣으세요.
+  // 방명록 연결 정보 (Supabase 프로젝트의 Connect 창에서 복사한 값).
   // publishable(또는 anon) 키는 공개돼도 괜찮은 키입니다. secret(service_role) 키는 절대 넣지 마세요.
   guestbook: {
-    supabaseUrl: process.env.NEXT_PUBLIC_SUPABASE_URL ?? "",
-    supabaseKey: process.env.NEXT_PUBLIC_SUPABASE_KEY ?? "",
+    supabaseUrl: "https://dlzgwlwubyrvfyxwhhwf.supabase.co",
+    supabaseKey: "sb_publishable_7ysU_tBnv3jAYnMqEVXuUQ_blxB_wUw",
   },
   links: [
     { label: "GitHub", href: "https://github.com/jisuring" },
