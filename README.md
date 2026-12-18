@@ -14,6 +14,27 @@ Jiseon의 포트폴리오 사이트입니다. Next.js로 만들었고, 정적 �
 
 색과 간격은 `app/globals.css` 맨 위의 디자인 토큰에서 바꿀 수 있습니다.
 
+## 방명록 설정하기
+
+방명록 글은 Supabase(무료 데이터베이스)에 저장됩니다. 연결하기 전에는 방명록 자리에 "준비하고 있어요" 문구가 보입니다.
+
+1. supabase.com 에 가입하고 New project로 프로젝트를 만듭니다. 지역은 Seoul을 고르면 됩니다.
+2. 왼쪽 메뉴 SQL Editor를 열고, 이 저장소의 `supabase/guestbook.sql` 내용을 전부 붙여 넣은 뒤 Run을 누릅니다.
+3. Project Settings > API Keys 에서 아래 두 값을 복사합니다.
+   - Project URL (예: `https://abcd1234.supabase.co`)
+   - publishable 키 (또는 anon 키). **secret / service_role 키는 쓰면 안 됩니다.**
+4. 두 값을 넣는 방법은 둘 중 하나를 고르세요.
+   - Vercel을 쓴다면: Vercel 프로젝트 > Settings > Environment Variables 에 `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_KEY` 로 추가하고 다시 배포
+   - 또는 `content/site.ts`의 `guestbook` 부분에서 `""` 따옴표 안에 직접 붙여 넣기
+
+### 올라온 글 공개하기
+
+새 글은 승인 전 상태로 저장되어 바로 보이지 않습니다.
+Supabase 대시보드 > Table Editor > `guestbook` 에서 글을 확인하고, `approved` 칸을 `true`로 바꾸면 방명록에 나타납니다.
+지우고 싶은 글은 같은 화면에서 행을 삭제하면 됩니다.
+
+스팸을 줄이기 위해 이름은 30자, 글은 500자까지 쓸 수 있고, 같은 브라우저에서는 30초에 한 번만 남길 수 있습니다.
+
 ## 내 컴퓨터에서 실행하기
 
 ```bash

@@ -1,6 +1,7 @@
 import { site } from "@/content/site";
 import { projects } from "@/content/projects";
 import WorkIndex from "@/components/WorkIndex";
+import Guestbook from "@/components/Guestbook";
 
 export default function Home() {
   return (
@@ -33,6 +34,11 @@ export default function Home() {
             ))}
           </ul>
         </div>
+      </section>
+
+      <section id="guestbook" className="section wrap guestbook-section" aria-labelledby="guestbook-title">
+        <h2 id="guestbook-title">방명록</h2>
+        <Guestbook />
       </section>
 
       <section id="contact" className="section wrap contact" aria-labelledby="contact-title">

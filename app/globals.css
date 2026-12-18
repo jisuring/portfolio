@@ -279,6 +279,127 @@ a {
   font-size: 15px;
 }
 
+/* ---------- 방명록 ---------- */
+.guestbook-section {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
+  gap: clamp(24px, 4vw, 56px);
+  padding-top: 24px;
+  background: var(--line-ink);
+}
+
+.guestbook {
+  display: grid;
+  gap: 64px;
+  max-width: 44em;
+}
+
+.guestbook-form {
+  display: grid;
+  gap: 20px;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+.field label {
+  font-size: 15px;
+  color: var(--graphite);
+}
+
+.field input,
+.field textarea {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--ink);
+  border-radius: 0;
+  padding: 8px 0;
+  resize: vertical;
+}
+
+.field input:focus-visible,
+.field textarea:focus-visible {
+  outline: none;
+  border-bottom: 2px solid var(--cobalt);
+  margin-bottom: -1px;
+}
+
+.counter {
+  justify-self: end;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.trap {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.form-foot {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.guestbook-form button {
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--paper);
+  background: var(--ink);
+  border: 0;
+  padding: 12px 28px;
+  cursor: pointer;
+}
+.guestbook-form button:hover {
+  background: var(--cobalt);
+}
+.guestbook-form button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.form-status {
+  font-size: 15px;
+}
+
+.error {
+  color: #b3261e;
+}
+
+.text-button {
+  font: inherit;
+  color: var(--cobalt);
+  background: none;
+  border: 0;
+  padding: 0;
+  border-bottom: 1px solid currentColor;
+  cursor: pointer;
+}
+
+.entry {
+  padding-block: 20px;
+  border-top: 1px solid var(--rule);
+}
+
+.entry-message {
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+.entry-meta {
+  margin-top: 6px;
+  font-size: 14px;
+}
+
 /* ---------- 연락하기 ---------- */
 .contact {
   padding-top: 24px;
@@ -420,7 +541,8 @@ a {
     margin-top: 6px;
     font-size: 15px;
   }
-  .about {
+  .about,
+  .guestbook-section {
     grid-template-columns: 1fr;
   }
   .project-facts {

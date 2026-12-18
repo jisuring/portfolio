@@ -24,6 +24,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <nav aria-label="주요 메뉴">
             <Link href="/#work">작업</Link>
             <Link href="/#about">소개</Link>
+            <Link href="/#guestbook">방명록</Link>
             <Link href="/#contact">연락하기</Link>
           </nav>
         </header>
